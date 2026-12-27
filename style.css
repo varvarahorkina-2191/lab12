@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #443337;
+}
+
+.logo, h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #791e3e;
+}
+
+.logo {
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+a {
+    color: #791e3e;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 54px;
+    max-width: 450px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+#studio p {
+    max-width: 460px;
+    font-size: 18px;
+}
+
+#benefits {
+    background-color: #f5e2e3;
+}
+
+.card {
+    border: none;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+.btn, footer {
+    background-color: #791e3e;
+    color: white;
+}
+
+.btn:hover, .btn:focus {
+    background-color: #56132b;
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    nav {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+}
