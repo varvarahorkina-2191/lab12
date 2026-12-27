@@ -8,88 +8,65 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="border-bottom">
-        <div class="container d-flex flex-wrap justify-content-between align-items-center py-3">
-            <a class="logo" href="#studio">LUNA</a>
-            <nav class="d-flex gap-3">
-                <a href="#studio">О студии</a>
-                <a href="#benefits">Преимущества</a>
-                <a href="#contacts">Контакты</a>
-            </nav>
+    <header class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <h1>LUNA</h1>
+                    <p class="subtitle">Студия пилатеса в Москве</p>
+                    <ul class="list-unstyled">
+                        <li>Пилатес на реформерах</li>
+                        <li>Индивидуальные занятия и мини-группы</li>
+                    </ul>
+                    <a href="#contacts" class="btn btn-light mt-2 px-4 py-2">Записаться на занятие</a>
+                </div>
+                <div class="col-md-6">
+                    <img src="pilates.webp" alt="Девушка выполняет наклон с мячом на реформере">
+                </div>
+            </div>
         </div>
     </header>
 
     <main>
-        <!-- На телефоне текст и фотография идут друг за другом -->
-        <section id="studio" class="container py-5">
+        <section class="container py-5">
             <div class="row align-items-center g-4">
-                <div class="col-md-6">
-                    <h1>Студия пилатеса LUNA</h1>
-                    <p class="my-4">В нашей студии в Москве мы проводим занятия на реформерах.
-                        Можно тренироваться с инструктором индивидуально или в мини-группе.</p>
-                    <a class="btn px-4 py-2" href="#form">Записаться на занятие</a>
+                <div class="col-md-7">
+                    <h2>О студии</h2>
+                    <p>В LUNA мы занимаемся на реформерах — тренажёрах с подвижной платформой и пружинами. Тренер подбирает сопротивление пружин под каждое упражнение.</p>
+                    <p><strong>Для начинающих.</strong> На первом занятии покажем, как настроить тренажёр и выполнять базовые движения.</p>
+                    <p><strong>До четырёх человек в группе.</strong> Тренер видит, как вы двигаетесь, и помогает поправить технику.</p>
+                    <p class="mb-0"><strong>Гибкое расписание.</strong> Можно прийти до работы, после учёбы или в выходной день.</p>
                 </div>
-                <div class="col-md-6">
-                    <img src="pilates.png" class="img-fluid rounded" alt="Занятие пилатесом на реформере">
+                <div class="col-md-5">
+                    <img src="studio.webp" alt="Светлый зал LUNA с реформерами и арочными зеркалами">
                 </div>
             </div>
         </section>
 
-        <section id="benefits" class="py-5">
+        <section id="contacts" class="py-5">
             <div class="container">
-                <h2 class="text-center mb-4">Почему выбирают LUNA</h2>
-                <div class="row g-3">
-                    <div class="col-md-4">
-                        <div class="card h-100 p-4">
-                            <h3>Маленькие группы</h3>
-                            <p>В группе до четырёх человек. Тренер успевает уделить внимание каждому.</p>
-                        </div>
+                <h2 class="text-center mb-4">Контакты</h2>
+                <div class="row justify-content-center g-4">
+                    <div class="col-md-6 col-lg-5">
+                        <form action="mailto:luna@example.com" method="post" enctype="text/plain">
+                            <input class="form-control mb-3" type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>
+                            <input class="form-control mb-3" type="email" name="email" placeholder="Электронная почта" aria-label="Электронная почта" required>
+                            <textarea class="form-control mb-3" name="message" rows="4" placeholder="Ваше сообщение" aria-label="Ваше сообщение" required></textarea>
+                            <button type="submit" class="btn btn-light px-4 py-2">Написать в студию</button>
+                            <p class="small mt-2 mb-0">Откроется почтовое приложение.</p>
+                        </form>
                     </div>
-                    <div class="col-md-4">
-                        <div class="card h-100 p-4">
-                            <h3>Подходит новичкам</h3>
-                            <p>На первом занятии покажем, как настроить тренажёр и выполнить базовые упражнения.</p>
-                        </div>
+                    <div class="col-md-5 col-lg-4 ps-md-5">
+                        <address>
+                            <p><strong>Адрес</strong><br>Москва, ул. Лесная, 12</p>
+                            <p><strong>Часы работы</strong><br>Ежедневно с 8:00 до 21:00</p>
+                            <p><strong>Почта</strong><br><a href="mailto:luna@example.com">luna@example.com</a></p>
+                        </address>
                     </div>
-                    <div class="col-md-4">
-                        <div class="card h-100 p-4">
-                            <h3>Удобное расписание</h3>
-                            <p>Можно прийти утром перед работой, вечером после учёбы или в выходные.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contacts" class="container py-5">
-            <div class="row g-4">
-                <div class="col-md-6">
-                    <h2>Контакты</h2>
-                    <p>Москва, ул. Лесная, 12</p>
-                    <p>Ежедневно с 8:00 до 21:00</p>
-                    <a href="mailto:luna@example.com">luna@example.com</a>
-                </div>
-                <div class="col-md-6">
-                    <h2>Запись на занятие</h2>
-                    <form id="form" action="mailto:luna@example.com" method="post" enctype="text/plain">
-                        <label class="form-label" for="name">Имя</label>
-                        <input class="form-control mb-3" type="text" id="name" name="name" required>
-
-                        <label class="form-label" for="email">Электронная почта</label>
-                        <input class="form-control mb-3" type="email" id="email" name="email" required>
-
-                        <label class="form-label" for="message">Сообщение</label>
-                        <textarea class="form-control mb-3" id="message" name="message" rows="3"
-                            placeholder="В какой день вам удобно прийти?" required></textarea>
-
-                        <button class="btn px-4 py-2" type="submit">Создать письмо</button>
-                        <p class="small mt-2">Для отправки откроется почтовое приложение.</p>
-                    </form>
                 </div>
             </div>
         </section>
     </main>
-
-    <footer class="text-center py-3">LUNA · Хоркина Варвара · 251-361</footer>
+    <footer class="text-center small py-3">LUNA · Хоркина Варвара · 251-361</footer>
 </body>
 </html>
